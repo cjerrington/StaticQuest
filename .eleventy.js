@@ -43,9 +43,9 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addFilter("unique", function(collection) {
-    const values = collection.map(item =>
-    item.data.ssg.trim().toLowerCase()
-    );
+    const values = collection
+      .map(item => (item.data.ssg || "").trim().toLowerCase())
+      .filter(Boolean);
     return [...new Set(values)];
   });
 
@@ -58,7 +58,10 @@ module.exports = function(eleventyConfig) {
     const counts = {};
 
     collection.forEach(item => {
-      const key = item.data.ssg.trim().toLowerCase();
+      const key = (item.data.ssg || "").trim().toLowerCase();
+      if (!key) {
+        return;
+      }
 
       if (!counts[key]) {
         counts[key] = 0;
