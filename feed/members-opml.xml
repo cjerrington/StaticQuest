@@ -2,7 +2,7 @@
 <opml version="1.0">
     <head>
         <title>RSS Feeds for all Static.Quest's members</title>
-        <dateCreated>Tue, 17 Nov 2026 21:28:32 GMT</dateCreated>
+        <dateCreated>Tue, 01 Dec 2026 21:52:33 GMT</dateCreated>
     </head>
     <body>
             <outline text="Andreas" title="Andreas" type="rss" xmlUrl="82mhz.net/index.xml" htmlUrl="82mhz.net"/>
@@ -24,6 +24,9 @@
             
         
             <outline text="Aman Mittal" title="Aman Mittal" type="rss" xmlUrl="amanhimself.dev/rss.xml" htmlUrl="amanhimself.dev"/>
+            
+        
+            <outline text="Anshul Sharma" title="Anshul Sharma" type="rss" xmlUrl="anshulsharma.org/rss.xml" htmlUrl="anshulsharma.org"/>
             
         
             <outline text="Arjun" title="Arjun" type="rss" xmlUrl="arjun9124.github.io/index.xml" htmlUrl="arjun9124.github.io"/>
@@ -57,6 +60,9 @@
             
         
         
+            <outline text="NicknEma" title="NicknEma" type="rss" xmlUrl="changemymind.neocities.org/rss.xml" htmlUrl="changemymind.neocities.org"/>
+            
+        
             <outline text="Clayton Errington" title="Clayton Errington" type="rss" xmlUrl="claytonerrington.com/feed/" htmlUrl="claytonerrington.com"/>
             
         
@@ -89,6 +95,7 @@
         
             <outline text="Joel G." title="Joel G." type="rss" xmlUrl="joelchrono.xyz/feed.xml" htmlUrl="joelchrono.xyz"/>
             
+        
         
         
             <outline text="Jorge Sanz" title="Jorge Sanz" type="rss" xmlUrl="jorgesanz.net/index.xml" htmlUrl="jorgesanz.net"/>
@@ -174,6 +181,9 @@
             <outline text="stoerdebegga" title="stoerdebegga" type="rss" xmlUrl="stoerdebegga.org/rss.xml" htmlUrl="stoerdebegga.org"/>
             
         
+        
+            <outline text="The Solar Princess" title="The Solar Princess" type="rss" xmlUrl="thesolarprincess.org/feed_en.rss" htmlUrl="thesolarprincess.org"/>
+            
         
             <outline text="Thiago Perrotta" title="Thiago Perrotta" type="rss" xmlUrl="perrotta.dev/index.xml" htmlUrl="perrotta.dev"/>
             
