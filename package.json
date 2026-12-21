@@ -33,6 +33,6 @@
     "luxon": "^3.7.2",
     "markdown-it": "^15.0.3",
     "markdown-it-anchor": "^10.1.0",
-    "simpledotcss": "^2.3.7"
+    "simpledotcss": "^2.3.8"
   }
 }
